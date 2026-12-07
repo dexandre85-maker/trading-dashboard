@@ -4,6 +4,7 @@ Run locally: streamlit run main.py
 """
 import base64
 import html
+import json
 import os
 import requests
 import streamlit as st
